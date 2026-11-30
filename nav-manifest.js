@@ -8,7 +8,8 @@ window.NAV_MANIFEST = {
  },
  "lens": {
   "g": "lens",
-  "label": "The Lens"
+  "label": "The Lens",
+  "collapsed": true
  },
  "groups": [
   {
@@ -92,12 +93,12 @@ window.NAV_MANIFEST = {
     {
      "g": "emfsch",
      "label": "EMF School",
-     "collapsed": false
+     "collapsed": true
     },
     {
      "g": "mindsch",
      "label": "Mind School",
-     "collapsed": false
+     "collapsed": true
     }
    ],
    "sub": [
@@ -751,7 +752,7 @@ window.NAV_MANIFEST = {
   {
    "g": "o",
    "label": "Orient",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "Kaja",
@@ -909,7 +910,7 @@ window.NAV_MANIFEST = {
   {
    "g": "y",
    "label": "You, over time",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "Your own record",
@@ -1026,14 +1027,8 @@ window.NAV_MANIFEST = {
   {
    "g": "f",
    "label": "Framework &amp; canon",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
-    {
-     "label": "Life Coach",
-     "id": "lifecoachBtn",
-     "title": "Life Coach — the MindInertia method and the coach who created it",
-     "cls": "lifecoachbtn"
-    },
     {
      "label": "ToE",
      "id": "cosmosBtn",
@@ -1089,7 +1084,7 @@ window.NAV_MANIFEST = {
   {
    "g": "crs",
    "label": "The Course",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "KNOW THYSELF",
@@ -1100,96 +1095,9 @@ window.NAV_MANIFEST = {
    ]
   },
   {
-   "g": "com",
-   "label": "Comedy",
-   "collapsed": false,
-   "items": [
-    {
-     "label": "The Comedy",
-     "id": "tp_comedyBtn",
-     "title": "The Comedy — stand-up material from openers and one-liners to full sets, roasts and crowd work, and the craft of building a joke and testing it"
-    },
-    {
-     "label": "The Roast",
-     "id": "tp_roastBtn",
-     "title": "The Roast — the edgier stand-up, taking aim at modern life, work, money, love, the generations and pretty much the whole species"
-    },
-    {
-     "label": "The Entitled",
-     "id": "tp_entitledBtn",
-     "title": "The Entitled — entitlement and showy virtue roasted without mercy, from the people who demand the manager and hunt for upgrades to the line-cutters, freeloaders and main characters"
-    },
-    {
-     "label": "The Battle of the Sexes",
-     "id": "tp_sexesBtn",
-     "title": "The Battle of the Sexes — men and women roasted evenly, side by side, with both sides losing every round"
-    },
-    {
-     "label": "The Void",
-     "id": "tp_voidBtn",
-     "title": "The Void — existential comedy, light and dark, about time, meaning, the size of the universe, death, being forgotten and the end of everything"
-    },
-    {
-     "label": "The Existential Crisis",
-     "id": "tp_crisisBtn",
-     "title": "The Existential Crisis — dark comedy about meaning and identity: who you are, who you were going to be, and a universe that never sent the instructions"
-    },
-    {
-     "label": "The Sketch",
-     "id": "tp_sketchBtn",
-     "title": "The Sketch — short scenes for two or three players on a bare stage, how a sketch is built, and original scenes set at work, at home, on a date and in the waiting room"
-    },
-    {
-     "label": "Improv",
-     "id": "tp_improvBtn",
-     "title": "Improv — improvised comedy for a group just starting out, the rules and when to break them, warm-ups and games, and a first session and a first show"
-    },
-    {
-     "label": "The Sitcom",
-     "id": "tp_sitcomBtn",
-     "title": "The Sitcom — an original half-hour comedy built from the ground up, from the premise and the characters to the pilot and a whole first season"
-    },
-    {
-     "label": "Satire",
-     "id": "tp_satireBtn",
-     "title": "Satire — institutions and familiar types mocked in their own language, from the permit office and the company memo to the press release and the terms of service"
-    },
-    {
-     "label": "Storytelling",
-     "id": "tp_storytellingBtn",
-     "title": "Storytelling — long, funny stories told on stage by made-up narrators, and how a good stage story is built"
-    },
-    {
-     "label": "Clean",
-     "id": "tp_cleanBtn",
-     "title": "Clean — comedy for any room, from stand-up about everyday things to lines and whole speeches for the office party, the wedding toast and the family dinner"
-    },
-    {
-     "label": "Puns and Wordplay",
-     "id": "tp_wordplayBtn",
-     "title": "Puns and Wordplay — original puns on all sorts of subjects, real groaners, tangled words and silly definitions, and shaggy-dog stories that take the long way round"
-    },
-    {
-     "label": "The Absurd",
-     "id": "tp_absurdBtn",
-     "title": "The Absurd — impossible ideas told with a perfectly straight face, from surreal stand-up and anti-jokes to impossible animals and nonsense verse"
-    },
-    {
-     "label": "Characters",
-     "id": "tp_charactersBtn",
-     "title": "Characters — a cast of recurring characters from one small lakeside town, each with a want, a voice and bits of their own, and the nights they all meet"
-    },
-    {
-     "label": "Musical Comedy",
-     "id": "tp_musicalcomedyBtn",
-     "title": "Musical Comedy — original comic songs with full lyrics and the music described in words, from fast patter songs to love songs gone wrong"
-    }
-   ]
-  },
-  {
    "g": "act",
    "label": "Activate",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "The Connection Game",
@@ -1231,7 +1139,7 @@ window.NAV_MANIFEST = {
   {
    "g": "r",
    "label": "Read &amp; explore",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "Fictions",
@@ -1263,7 +1171,7 @@ window.NAV_MANIFEST = {
   {
    "g": "l",
    "label": "Life library",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "Financial",
@@ -1371,7 +1279,7 @@ window.NAV_MANIFEST = {
   {
    "g": "ll",
    "label": "Living",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "Food",
@@ -1487,18 +1395,13 @@ window.NAV_MANIFEST = {
      "label": "Pickleball",
      "id": "pickleballBtn",
      "title": "Pickleball — courts, clubs &amp; how to play"
-    },
-    {
-     "label": "Spy Screen",
-     "id": "spyBtn",
-     "title": "Spy Screen — spy shows &amp; movies, by Canadian streamer"
     }
    ]
   },
   {
    "g": "cx",
    "label": "Connection",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "Hearth",
@@ -1570,7 +1473,7 @@ window.NAV_MANIFEST = {
   {
    "g": "go",
    "label": "Getting Out There",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "Field Quests",
@@ -1593,13 +1496,13 @@ window.NAV_MANIFEST = {
    "g": "klib",
    "label": "Knowledge library",
    "count": true,
-   "collapsed": false,
+   "collapsed": true,
    "items": [],
    "sub": [
     {
      "g": "sci",
      "label": "The Sciences",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Physics",
@@ -1746,7 +1649,7 @@ window.NAV_MANIFEST = {
     {
      "g": "hw",
      "label": "How We Work",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "The Body's Alarm",
@@ -1933,7 +1836,7 @@ window.NAV_MANIFEST = {
     {
      "g": "kph",
      "label": "Philosophy",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Philosophy",
@@ -2055,6 +1958,7 @@ window.NAV_MANIFEST = {
     {
      "g": "dm",
      "label": "Doubt &amp; Method",
+     "collapsed": true,
      "items": [
       {
        "label": "Scientific Scepticism",
@@ -2146,7 +2050,7 @@ window.NAV_MANIFEST = {
     {
      "g": "seen",
      "label": "Seen from the Whole",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Answers Sitting in the Wrong Room",
@@ -2223,7 +2127,7 @@ window.NAV_MANIFEST = {
     {
      "g": "pt",
      "label": "Peoples &amp; Antiquity",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "The Vikings",
@@ -2405,7 +2309,7 @@ window.NAV_MANIFEST = {
     {
      "g": "hi",
      "label": "History",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "World History",
@@ -2562,7 +2466,7 @@ window.NAV_MANIFEST = {
     {
      "g": "fm",
      "label": "Faith &amp; Mysticism",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Judaism",
@@ -2789,7 +2693,7 @@ window.NAV_MANIFEST = {
     {
      "g": "art",
      "label": "Arts &amp; Letters",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "World Mythology",
@@ -2851,7 +2755,7 @@ window.NAV_MANIFEST = {
     {
      "g": "kn",
      "label": "Knowledge",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Geography",
@@ -2903,7 +2807,7 @@ window.NAV_MANIFEST = {
     {
      "g": "sl",
      "label": "Society, Law &amp; Money",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Economics",
@@ -2991,11 +2895,6 @@ window.NAV_MANIFEST = {
        "title": "Teaching, Facilitation and Retreat Design — how people learn, designing a course, holding a room, designing a retreat"
       },
       {
-       "label": "Coaching",
-       "id": "tp_coachingBtn",
-       "title": "Coaching — what coaching really is, where it came from, what credentials mean when nobody regulates it, the questions that do the real work, how coaches find clients, and what the evidence says"
-      },
-      {
        "label": "Public Speaking",
        "id": "tp_speakingBtn",
        "title": "Public Speaking — getting past the fear, shaping a talk and delivering it, persuading people fairly, and what the tradition and the research teach"
@@ -3005,7 +2904,7 @@ window.NAV_MANIFEST = {
     {
      "g": "prac",
      "label": "Practical Skills",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Home Repair and Maintenance",
@@ -3057,7 +2956,7 @@ window.NAV_MANIFEST = {
     {
      "g": "sg",
      "label": "Simplicity &amp; the Good Life",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "People Are Simple",
@@ -3189,7 +3088,7 @@ window.NAV_MANIFEST = {
     {
      "g": "lw",
      "label": "The Living World",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "The Animal Kingdom",
@@ -3331,7 +3230,7 @@ window.NAV_MANIFEST = {
     {
      "g": "ws",
      "label": "Wild &amp; Survival",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Ontario Edible Plants",
@@ -3393,7 +3292,7 @@ window.NAV_MANIFEST = {
     {
      "g": "co",
      "label": "Canada Outdoors",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "BC Outdoor Recreation",
@@ -3490,7 +3389,7 @@ window.NAV_MANIFEST = {
     {
      "g": "pp",
      "label": "Parks &amp; Places",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Canada's National Parks",
@@ -3582,7 +3481,7 @@ window.NAV_MANIFEST = {
     {
      "g": "ca",
      "label": "Cosmos",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Astronomy",
@@ -3679,7 +3578,7 @@ window.NAV_MANIFEST = {
     {
      "g": "al",
      "label": "Aliens &amp; the Unexplained",
-     "collapsed": false,
+     "collapsed": true,
      "items": [
       {
        "label": "Aliens",
@@ -3818,7 +3717,7 @@ window.NAV_MANIFEST = {
   {
    "g": "ab",
    "label": "Kaja's Articles &amp; Blogs",
-   "collapsed": false,
+   "collapsed": true,
    "items": [
     {
      "label": "Blogs",
