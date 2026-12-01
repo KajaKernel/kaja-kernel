@@ -1096,7 +1096,7 @@ window.NAV_MANIFEST = {
   },
   {
    "g": "act",
-   "label": "Activate",
+   "label": "Engage",
    "collapsed": true,
    "items": [
     {
