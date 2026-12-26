@@ -1,0 +1,12 @@
+What reads the words in pictures and handwriting for the Binder (kaja-ocr.js), added r1154 (2026-12-23), queue item 359.
+
+find.js                PP-OCRv6 text detection, small      Apache-2.0   PaddlePaddle authors (PaddleOCR), in the ONNX form that
+                       RapidAI's RapidOCR carries, from PyPI  rapidocr 3.10.1  (PP-OCRv6_det_small.onnx)
+                       sha256 of the model  090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f
+read.1.js, read.2.js   PP-OCRv6 text recognition, small    Apache-2.0   the same (PP-OCRv6_rec_small.onnx), in two parts
+                       sha256 of the model  6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884
+letters.js             the letters the second one knows, taken out of it
+LICENSE.txt            the Apache License 2.0, as RapidOCR carries it
+
+Each model is the published file, byte for byte, written as text so that a page opened from a folder can load it. They run on
+ONNX Runtime Web (MIT), already here in vendor/voices/. Nothing is sent anywhere: the pictures are read on this computer.

@@ -1,0 +1,10 @@
+What finds the thing in a picture, so that what is behind it can be taken out (kaja-cutout.js). Added r1160 (2026-12-23), queue item 359.
+
+  part.1.js, part.2.js, part.3.js
+      IS-Net, general use: isnet-general-use.onnx, from "Highly Accurate Dichotomous Image Segmentation" (Xuebin Qin and others, 2022,
+      github.com/xuebinqin/DIS), as danielgatis/rembg carries it in its release v0.0.0.            Apache-2.0 (LICENSE.txt)
+      sha256 of the model as it came: 60920e99c45464f2ba57bee2ad08c919a52bbf852739e96947fbb4358c0d964a
+      Changed here: the weights of its convolutions are kept as eight-bit numbers (one scale for each channel) and turned back into
+      full numbers when it is opened, which makes the file a quarter of the size. Written as base64 in three pieces.
+
+It runs on the ONNX Runtime Web that is already in vendor/voices/.
