@@ -1,0 +1,16 @@
+What finds the thing in a photograph that a finger is on (kaja-photoeye.js), added r1226, 2026-12-28.
+
+  part.1.js   the part that looks at the picture
+  part.2.js   the part that says how far a thing goes
+
+MobileSAM: "Faster Segment Anything: Towards Lightweight SAM for Mobile Applications", Chaoning Zhang and others, 2023, after "Segment Anything",
+Alexander Kirillov and others, Meta AI Research, 2023. Apache-2.0 (LICENSE.txt), from github.com/ChaoningZhang/MobileSAM, weights/mobile_sam.pt,
+sha256 6dbb90523a35330fedd7f1d3dfc66f995213d81b29a5ca8108dbcdd4e37d6c2f.
+
+What was changed: written out as two ONNX graphs with the weights taken out of them, and the weights kept as eight-bit numbers with a scale for each
+row, which the page makes into ordinary numbers again before it starts. Carried as text so that it can be opened from a folder. It runs on the ONNX
+Runtime Web in vendor/voices/, on the graphics card where there is one and on the processor where there isn't.
+
+sha256 of what is here:
+  part.1.js   df101fca909aedb227317092cdbf553b6ee01f44527b51400a4e67639c87a688
+  part.2.js   21a7a4863bb28a43c31faf5654229d6da22612b229dbcc2b4de3d1ce47761038

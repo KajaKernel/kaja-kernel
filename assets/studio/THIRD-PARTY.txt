@@ -1,0 +1,23 @@
+Who played and recorded the instruments in Kaja Studio (kaja-studiosound.js plays them). Added r1228 (2026-12-28), queue item 430.
+
+Each file holds one instrument. Every recording was cut to its note, brought to the same loudness as its neighbours, looped where a held note
+wants it, and written again as Opus; nothing was added to them.
+
+  smp-piano.js
+      Salamander Grand Piano, version 3: a Yamaha C5, played and recorded by Alexander Holm (github.com/sfzinstruments/SalamanderGrandPiano).
+      Creative Commons Attribution 3.0 (creativecommons.org/licenses/by/3.0/). Changed here as above: five of its layers are used, and every third
+      semitone of the keyboard, as he recorded it.
+  smp-epiano.js
+      jRhodes3d: a 1977 Rhodes Mark I, recorded by Jeff Learman (github.com/sfzinstruments/jlearman.jRhodes3d).
+      Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0/). Changed here as above.
+  smp-upright.js, smp-ebass.js, smp-guitar.js, smp-eguitar.js
+      Meatbass, Growlybass, Shinyguitar and Emilyguitar: D. Smolken and Karoryfer Samples. CC0, given to everybody.
+  smp-hollow.js
+      Black And Green Guitars: Brian Wood and Karoryfer Samples. CC0.
+  smp-drums.js
+      Virtuosity Drums: Austin McMahon, recorded at Virtuosity Musical Instruments in Boston, by Versilian Studios and Karoryfer Samples. CC0.
+  smp-violins.js, smp-violas.js, smp-cellos.js, smp-basses.js, smp-pizz.js, smp-spic.js, smp-harp.js, smp-flute.js, smp-oboe.js, smp-clarinet.js,
+  smp-bassoon.js, smp-horn.js, smp-trumpet.js, smp-trombone.js, smp-tuba.js, smp-glock.js, smp-marimba.js, smp-xylo.js, smp-timpani.js, smp-organ.js
+      VS Chamber Orchestra, Community Edition: Sam Gossner, Simon Dalzell and their players, Versilian Studios (github.com/sgossner/VSCO-2-CE). CC0.
+
+The drum machine, the bell and the synthesiser aren't recordings. They're worked out in the program.

@@ -1,0 +1,15 @@
+What reads a camera's own negatives (kaja-photoraw.js), added r1226, 2026-12-28.
+
+  libraw.js   LibRaw 0.22.1, built for browsers, with the piece that joins it to JavaScript
+
+LibRaw: Copyright (C) 2008-2025 LibRaw LLC, www.libraw.org, github.com/LibRaw/LibRaw. Its licence is the LGPL 2.1 or the CDDL 1.0,
+whichever you like; the first is in LICENSE.LGPL.txt, and LibRaw's own notice is in COPYRIGHT.txt. It is based on dcraw.c by Dave Coffin.
+The wrapper: libraw-wasm, ybouane and contributors, by way of libraw-wasm-nothread 1.6.0-nothread.1, Oscar Gallego Ruiz. ISC (LICENSE-wrapper.txt),
+from npm. The source and the way it is built are in those two projects, so anybody can build it again and put their own in its place.
+
+What was changed: nothing in LibRaw. The JavaScript is carried as text and the program as letters, so that they can be opened from a folder.
+
+The photograph to practise on (assets/photo/aurora.js) is NASA's, ISS042-E-297200, and belongs to everybody. It came by way of the tests of rawpy.
+
+sha256 of what is here:
+  libraw.js   0e2782ee7453768c80e1691c346084fb1c52b3dc14a63fd652c65087f6d82204

@@ -1,0 +1,29 @@
+Once Round, the film that Kaja Film (kaja-film.js, queue item 388) opens on. Every file here is a video, a sound or a picture written as letters, so that
+a page opened from a folder can load it. All of it was made for Kaja, from these:
+
+rise, sea, day, sand, set, city, ital, storm, stormb, stormc, aur, last (.js)
+    H.264 video, 1280 by 720, 24 pictures a second, drawn by a program written for it (the light in the air, the clouds' height and shadows, the lightning, the
+    airglow and the aurora are all worked out, dot by dot). What it draws from:
+    The ground, by day     NASA's Blue Marble: Next Generation (Reto Stöckli and others, NASA Earth Observatory), as tiles, from npm @freetiler/nasa-bluemarble 
+                           (its code is MIT). NASA's pictures aren't under copyright.
+    The clouds, the lights of the cities, and where the sea is
+                           NASA Visible Earth: Blue Marble clouds, Earth's City Lights (data from the Defense Meteorological Satellite Program), and the ocean mask, 
+                           as carried by github.com/franky-adl/threejs-earth (its code is MIT, copyright 2023 franky-adl).
+    The stars              the Yale Bright Star Catalogue, 5th revised edition (Hoffleit and Warren, 1991), as carried by github.com/brettonw/YaleBrightStarCatalog (MIT).
+    The curve from light to screen   Stephen Hill's fit of the ACES output transform (MIT).
+dawn.js, deck.js
+    The International Space Station: NASA's own model (IGOAL, Johnson Space Center), from github.com/nasa/NASA-3D-Resources, lit and rendered with Blender's Cycles.
+    NASA asks that its emblem not be used to suggest that it stands behind something. It isn't used here.
+voice.js
+    Kokoro-82M (hexgrad, Apache-2.0), the voice af_heart, through kokoro-onnx (MIT). The words were written for it.
+music.js
+    Written for it. Played on the Salamander Grand Piano by Alexander Holm (CC BY 3.0) and the VS Chamber Orchestra, Community Edition, by Versilian Studios (CC0),
+    both of which are already in assets/studio, with their papers.
+fans.js, and the crackle in the three storms
+    Made from nothing by a program written for it.
+first.js
+    One picture out of the film itself, made smaller, for the moment before the rest has come. What's true of the shot it's from is true of it.
+once.js
+    When each word is said, as kaja-filmsaid.js heard it, and where Andros is in each picture, as kaja-filmlook.js followed it.
+
+The credit that CC BY asks for is on the screen at the end of the film as well, and in “What this one is made of”.

@@ -1,0 +1,19 @@
+What listens to a recording in Kaja Film and writes down what's said in it (kaja-filmsaid.js), queue item 388.
+
+enc.1.js to enc.3.js     the half that listens      sha256 98fd39e6f8c8621e1e25240d2eb528e93f4a405a41def10f5b3bd6c5dff6ea4f
+dec.1.js to dec.3.js     the half that writes       sha256 a366f0448df8fb0ca0b6b071c9151d191e0bc0c23441f8c52391c19853708e83
+head.1.js to head.3.js   the table of word pieces   sha256 d9521eb899c7ae7c0ed560be9e64429528eaed1b8fc3e5071dfade081be36500
+words.js                 the word pieces themselves, taken out of the model's tokenizer
+
+Whisper, the base size, which knows ninety-nine languages, by OpenAI (Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine McLeavey and Ilya Sutskever,
+"Robust Speech Recognition via Large-Scale Weak Supervision", 2022). The code and the weights came out under the MIT licence, and the copy these were made from is
+onnx-community/whisper-base at revision 27a07b4b52b3a4c5886134bb4320e93e1a4bbc7c, in eight-bit ONNX form, under the Apache License 2.0 (LICENSE.txt), from the npm
+package tempest-whisper-base.
+
+They have been changed, as that licence allows, and this is the notice it asks for. In the first half, two layers that no runtime could run on the processor were put
+back into ordinary numbers. In the second, the table of word pieces was taken out and made into a small model of its own, so that it's held once and not three times
+over, and the cross attention of the last three layers was let out, which is how the moment of each word is found. The numbers it learned are the ones it was
+published with. The scripts that did it are whe.py, whx.py and speech.py, kept with this part's working papers.
+
+It all runs on ONNX Runtime Web (MIT), already here in vendor/voices/. Nothing that's listened to is sent anywhere. Kaja Film works without this folder; it can only
+not write down what's said.

@@ -1,0 +1,7 @@
+What the small models run on when there's a graphics card (kaja-modelrun.js). Added r1226 (2026-12-28), queue item 430.
+
+  gpu.js            ONNX Runtime Web 1.30.0, dist/ort.webgpu.bundle.min.mjs, carried as text                        MIT   © Microsoft Corporation
+  gpu.1.js, .2.js   ONNX Runtime Web 1.30.0, dist/ort-wasm-simd-threaded.asyncify.wasm, as base64 in two pieces     MIT   (LICENSE.txt)
+
+They're the same as ort-webgpu.js and ort-wasm-webgpu.js in vendor/voices/, in pieces small enough for a website. What changed at the ends of the
+first is written there. On the processor the models run on ort-web.js and ort-wasm.js in vendor/voices/.

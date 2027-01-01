@@ -1,0 +1,7 @@
+What in The Long Breath was made by other people, and on what terms.
+
+The shape of the body (kaja-longbreath-mesh.js) was worked out from the MakeHuman project's base mesh, its targets, its skeleton and its weights, which its makers put in the public domain under CC0 1.0. The text is in makehuman-cc0.txt. The joints, the limits and everything that moves it were written for this.
+
+The eyes for posture (pose-eyes.js) are Google's MediaPipe Pose, npm package @mediapipe/pose 0.5.1675469404, under the Apache License 2.0, which is in mediapipe-pose-apache-2.0.txt. It's their files, packed into one so that a page opened from a folder can read them, and nothing in them has been changed. It's only opened if somebody asks to be seen, and nothing it sees leaves the computer.
+
+Figures were taken from published papers and worked into programs written for this: the leg's muscles from Rajagopal and others (2016, IEEE Transactions on Biomedical Engineering 63:2068), the arm's strengths from Holzbaur, Murray and Delp (2005, Annals of Biomedical Engineering 33:829), the weights of the parts from de Leva (1996, Journal of Biomechanics 29:1223), the heart and its reflex from deBoer, Karemaker and Strackee (1987, American Journal of Physiology 253:H680), blood and oxygen from Severinghaus (1979, Journal of Applied Physiology 46:599), and the bowls' partials from Inácio, Henrique and Antunes (2006, Acta Acustica united with Acustica 92:637). Figures aren't anybody's property, and these people are thanked for them.

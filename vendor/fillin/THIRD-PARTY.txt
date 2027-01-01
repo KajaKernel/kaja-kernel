@@ -1,0 +1,26 @@
+What fills a hole in a picture with what ought to be there (kaja-fillin.js, used by Kaja Photo). Added r1206 (2026-12-26), queue item 386; the bigger one r1226.
+
+  part.1.js
+      MI-GAN, 512 dots a side, taught on Places2: "MI-GAN: A Simple Baseline for Image Inpainting on Mobile Devices" (Andranik Sargsyan
+      and others, Picsart AI Research, 2023, github.com/Picsart-AI-Research/MI-GAN), by way of Sanster/models, release "migan".
+      MIT, code and weights (LICENSE.txt).
+      sha256 of the model as it came (migan_traced.pt): 038b82d90416f1d1af232486d76d07665aecdd988e0f16090b1e11a61820b800
+      It's what fills in where there's no graphics card.
+
+  big.1.js, big.2.js, big.3.js, big.4.js
+      LaMa, big-lama: "Resolution-robust Large Mask Inpainting with Fourier Convolutions" (Roman Suvorov and others, Samsung AI Center, 2021,
+      github.com/advimman/lama), by way of Sanster/models, release "add_big_lama".
+      Apache-2.0, code and weights (LICENSE-lama.txt).
+      sha256 of the model as it came (big-lama.pt): 344c77bbcb158f17dd143070d1e789f38a66c04202311ae3a258ef66667a9ea9
+      Changed here: built again from its weights for a square of 512, with its Fourier transforms written as multiplications, which come to the
+      same within two parts in a million, and its first five and last four layers kept in sixteen bits instead of eight.
+
+Both were written out as ONNX. The graph and the weights are apart: the weights are eight-bit numbers with a scale for each row, and the page makes them into ordinary numbers once, before
+it starts (kaja-modelrun.js). It runs on the ONNX Runtime Web in vendor/ort/ on the graphics card, or in vendor/voices/ on the processor.
+
+sha256 of what is here:
+  part.1.js   685e6e286fb23a55274ffc085149e088b9820736e55f5a82a52d16993c3b7651
+  big.1.js    1ac96542ec9046698742410370b04ca8230be1712e42add729b45826f5bbc20f
+  big.2.js    45dde328772e12f847eb9757cb4d65307d9c7c5b4ea83b13919fbf38d27eb796
+  big.3.js    9d8e0f048fd3de3f3957d5a7cf78171b37f14d1bb11f058eabbb7da84cb92185
+  big.4.js    8740d9f38d5ead32530adfe9fad325d8bc202af47bd6e64016299386e6b125de
